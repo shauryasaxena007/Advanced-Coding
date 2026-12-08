@@ -24,3 +24,4 @@ int main() {
 
     return 0;
 }
+//insert in Linked list
