@@ -11,7 +11,7 @@ struct ListNode{
     }
 
 
-}
+};
 // insert node
 void insert(ListNode*& head, int val){
     ListNode* newNode = new ListNode(val);
@@ -82,3 +82,4 @@ int main(){
 
     return 0;
 }
+//merge two sorted linked list
