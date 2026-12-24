@@ -17,4 +17,4 @@ int main() {
     }
 
     return 0;
-}
+}//frequency of elements in an array in hashing
