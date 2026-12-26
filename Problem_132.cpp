@@ -29,4 +29,4 @@ int main() {
     cout << "Pair not found";
 
     return 0;
-}
+}//two sum in hashing
