@@ -42,3 +42,4 @@ int main() {
 
     return 0;
 }
+//longest consecutive sequence
